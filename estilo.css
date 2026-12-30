@@ -97,3 +97,10 @@ td{padding:2px}
 figcaption{max-width:85%}
 }
 @media(max-width:370px){.detail,.toolbar{align-items:flex-start;flex-direction:column;gap:6px}th:first-child{font-size:10px}}
+.origin{display:grid;grid-template-columns:1fr 1.8fr;gap:8%;align-items:start;border-bottom:1px solid #dfe8ee}
+.origin .opening:not(.label){font-size:clamp(19px,1.7vw,22px);color:var(--ink);line-height:1.55}
+.account h3:not(:first-child){margin-top:32px}
+.account p+p{margin-top:14px}
+.account .voice:not(.label){color:#06685c;font-weight:700;font-size:19px}
+@media(min-width:981px){.origin>div:first-child{position:sticky;top:44px}}
+@media(max-width:980px){.origin{grid-template-columns:1fr;gap:32px}}
