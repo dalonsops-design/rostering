@@ -115,3 +115,5 @@ figcaption{max-width:85%}
 .showcase-frame{background:#fff;border:1px solid #dfe8ee;border-radius:16px;overflow:hidden;box-shadow:0 18px 48px #0b203112}
 .showcase-frame img{display:block;width:100%;height:auto}
 .feature-showcase figcaption{color:var(--muted)}
+.features-hero{margin:34px 0 48px}
+.features-hero figcaption{color:var(--muted)}
