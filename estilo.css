@@ -107,3 +107,5 @@ figcaption{max-width:85%}
 .roadmap ul{padding-left:1.2em;margin:20px 0 24px;color:var(--muted);font-size:17px}
 .roadmap li{padding-left:6px;margin-bottom:12px}
 .roadmap li::marker{color:#06685c}
+
+.contact{text-decoration:underline;text-underline-offset:3px}
