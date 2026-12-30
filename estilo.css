@@ -109,3 +109,9 @@ figcaption{max-width:85%}
 .roadmap li::marker{color:#06685c}
 
 .contact{text-decoration:underline;text-underline-offset:3px}
+.feature-showcase{margin-top:64px;padding-top:48px;border-top:1px solid #dfe8ee}
+.showcase-copy{max-width:750px;margin-bottom:28px}
+.showcase-copy h3{font-size:clamp(24px,2.8vw,32px);letter-spacing:-.04em;margin-bottom:12px}
+.showcase-frame{background:#fff;border:1px solid #dfe8ee;border-radius:16px;overflow:hidden;box-shadow:0 18px 48px #0b203112}
+.showcase-frame img{display:block;width:100%;height:auto}
+.feature-showcase figcaption{color:var(--muted)}
