@@ -101,6 +101,9 @@ figcaption{max-width:85%}
 .origin .opening:not(.label){font-size:clamp(19px,1.7vw,22px);color:var(--ink);line-height:1.55}
 .account h3:not(:first-child){margin-top:32px}
 .account p+p{margin-top:14px}
-.account .voice:not(.label){color:#06685c;font-weight:700;font-size:19px}
+.block .voice:not(.label){color:#06685c;font-weight:700;font-size:19px}
 @media(min-width:981px){.origin>div:first-child{position:sticky;top:44px}}
 @media(max-width:980px){.origin{grid-template-columns:1fr;gap:32px}}
+.roadmap ul{padding-left:1.2em;margin:20px 0 24px;color:var(--muted);font-size:17px}
+.roadmap li{padding-left:6px;margin-bottom:12px}
+.roadmap li::marker{color:#06685c}
